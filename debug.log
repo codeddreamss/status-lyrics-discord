@@ -1,0 +1,9 @@
+2026-05-15 18:55:26,136 - INFO - Lyrics Status Engine Ready. Listening...
+2026-05-15 18:55:26,851 - INFO - Now playing: widowdusk - woodbury town centre - bedroom demo
+2026-05-15 18:55:27,501 - ERROR - Lyrics error: HTTPSConnectionPool(host='lrclib.net', port=443): Max retries exceeded with url: /api/get?artist=widowdusk&track=woodbury%20town%20centre%20-%20bedroom%20demo (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)')))
+2026-05-15 18:55:27,502 - WARNING - No lyrics for: widowdusk - woodbury town centre - bedroom demo
+2026-05-15 18:55:27,905 - ERROR - Discord error: 401
+2026-05-15 18:55:51,121 - INFO - Now playing: The Sundays - Life Goes On
+2026-05-15 18:55:51,769 - ERROR - Lyrics error: HTTPSConnectionPool(host='lrclib.net', port=443): Max retries exceeded with url: /api/get?artist=The%20Sundays&track=Life%20Goes%20On (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)')))
+2026-05-15 18:55:51,769 - WARNING - No lyrics for: The Sundays - Life Goes On
+2026-05-15 18:55:52,112 - ERROR - Discord error: 401
